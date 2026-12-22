@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<XML_DIZ_INFO>
+  <MASTER_PAD_VERSION_INFO>
+    <MASTER_PAD_VERSION>4.0</MASTER_PAD_VERSION>
+    <MASTER_PAD_EDITOR>SEISHIN TEAM S.R.L.</MASTER_PAD_EDITOR>
+    <MASTER_PAD_INFO>Portable Application Description (PAD) for RadiStage Live Pro</MASTER_PAD_INFO>
+  </MASTER_PAD_VERSION_INFO>
+  <Company_Info>
+    <Company_Name>SEISHIN TEAM S.R.L.</Company_Name>
+    <Address_1>Str. Garoafei nr. 30</Address_1>
+    <City_Town>Sfantu Gheorghe</City_Town>
+    <State_Province>Covasna</State_Province>
+    <Zip_Postal_Code>520051</Zip_Postal_Code>
+    <Country>Romania</Country>
+    <Company_WebSite_URL>https://radistage.live</Company_WebSite_URL>
+    <Contact_Info>
+      <Author_First_Name>Seishin</Author_First_Name>
+      <Author_Last_Name>Broadcast Engineering</Author_Last_Name>
+      <Author_Email>info@radistage.live</Author_Email>
+      <Contact_First_Name>Support</Contact_First_Name>
+      <Contact_Last_Name>Team</Contact_Last_Name>
+      <Contact_Email>support@radistage.live</Contact_Email>
+    </Contact_Info>
+  </Company_Info>
+  <Program_Info>
+    <Program_Name>RadiStage Live Pro</Program_Name>
+    <Program_Version>1.1.0</Program_Version>
+    <Program_Release_Month>12</Program_Release_Month>
+    <Program_Release_Day>22</Program_Release_Day>
+    <Program_Release_Year>2026</Program_Release_Year>
+    <Program_Cost_Dollars>29.00</Program_Cost_Dollars>
+    <Program_Type>Shareware</Program_Type>
+    <Program_Release_Status>Major Update</Program_Release_Status>
+    <Program_Install_Support>Install and Uninstall</Program_Install_Support>
+    <Program_OS_Support>Mac OS X,Win11 x64</Program_OS_Support>
+    <Program_Language>English,Hungarian,Romanian,German,French,Spanish,Italian,Dutch,Portuguese,Polish,Czech,Slovak,Turkish,Japanese,Korean,ChineseSimplified,ChineseTraditional,Arabic</Program_Language>
+    <Program_Category_Class>Audio &amp; Multimedia::Video Tools</Program_Category_Class>
+    <Expire_Info>
+      <Has_Expire_Info>Y</Has_Expire_Info>
+      <Expire_Count>7</Expire_Count>
+      <Expire_Based_On>Days</Expire_Based_On>
+    </Expire_Info>
+  </Program_Info>
+  <Program_Descriptions>
+    <English>
+      <Keywords>visual radio,podcast studio,live streaming,mix-minus,obs alternative,vmix alternative,simulcast youtube facebook</Keywords>
+      <Char_Desc_80>4-camera visual radio, podcast &amp; live simulcast studio for Mac &amp; Win 11.</Char_Desc_80>
+      <Char_Desc_250>Turn your Mac or Windows 11 PC into a 4-camera visual radio and podcast broadcast desk with wireless QR phone cameras, 4G/5G remote browser guests with automatic Mix-Minus, dual YouTube + Facebook Live simulcast, and live audience polls.</Char_Desc_250>
+      <Char_Desc_450>RadiStage Live Pro is an all-in-one native broadcast production studio for macOS (Apple Silicon) and Windows 11. Connect up to 4 hybrid cameras (USB, HDMI capture, wireless Wi-Fi QR phones), invite remote 4G/5G browser guests with automatic Mix-Minus audio, route audio to physical radio consoles with self-mic mute, simulcast to YouTube Live and Facebook Live simultaneously, run live comment polls &amp; prize draws, and edit 1080p MP4 recordings.</Char_Desc_450>
+    </English>
+  </Program_Descriptions>
+  <Web_Info>
+    <Application_URLs>
+      <Application_Info_URL>https://radistage.live/en/</Application_Info_URL>
+      <Application_Order_URL>https://radistage.live/en/#pricing</Application_Order_URL>
+      <Application_Screenshot_URL>https://radistage.live/assets/studio_hero_1080p.png</Application_Screenshot_URL>
+      <Application_Icon_URL>https://radistage.live/assets/icon.png</Application_Icon_URL>
+      <Application_XML_File_URL>https://radistage.live/pad_radistage_live_pro.xml</Application_XML_File_URL>
+    </Application_URLs>
+    <Download_URLs>
+      <Primary_Download_URL>https://radistage.live/download/windows</Primary_Download_URL>
+      <Secondary_Download_URL>https://radistage.live/download/macos</Secondary_Download_URL>
+    </Download_URLs>
+  </Web_Info>
+</XML_DIZ_INFO>
